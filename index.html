@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Data Karyawan</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>📋 Data Karyawan</h1>
+        <form id="employeeForm">
+            <input type="hidden" id="id">
+            <input type="text" id="nama" placeholder="Nama" required>
+            <input type="text" id="nik" placeholder="NIK" required>
+            <input type="text" id="jabatan" placeholder="Jabatan" required>
+            <input type="date" id="tanggalMasuk" required>
+            <input type="number" id="gaji" placeholder="Gaji" required>
+            <input type="url" id="fotoURL" placeholder="Foto URL">
+            <button type="submit">💾 Simpan</button>
+        </form>
+        <table>
+            <thead>
+                <tr>
+                    <th>Nama</th>
+                    <th>NIK</th>
+                    <th>Jabatan</th>
+                    <th>Tanggal Masuk</th>
+                    <th>Gaji</th>
+                    <th>Foto</th>
+                    <th>Aksi</th>
+                </tr>
+            </thead>
+            <tbody id="employeeTable"></tbody>
+        </table>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
